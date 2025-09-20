@@ -1,0 +1,83 @@
+*{
+  margin: 2px 5px 5px 2px;
+
+  .card {
+    width: 400px;
+    border: 2px solid black;
+    border-radius: 25px;
+    padding: 7px;
+    margin: 5px;
+  }
+  
+  img {
+    width: 100%;
+    border-radius: 25px;
+  }
+  
+  h2 {
+    font-size: 40px;
+    color: #6832cd;
+  }
+  
+  span {
+    color: #9d6f24;
+  }
+  
+  h4 {
+    font-size: 30px;
+    text-align: center;
+    color: #bf581d;
+    padding-bottom: 3px;
+  }
+  
+  #pets {
+    /* margin: 20px; */
+    padding: 30px;
+    display: flex;
+    justify-content: space-evenly;
+  }
+
+/* Tablets (width < 1024px) */
+@media screen and (max-width: 1024px) {
+  .card {
+    width: 45%;
+  }
+
+  h2 {
+    font-size: 32px;
+  }
+
+  h4 {
+    font-size: 24px;
+  }
+}
+
+/* Mobile (width < 768px) */
+@media screen and (max-width: 768px) {
+  #pets {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .card {
+    width: 90%;
+    margin: 10px;
+  }
+
+  h2 {
+    font-size: 28px;
+    text-align: center;
+  }
+
+  h1 {
+    font-size: 24px;
+    text-align: center;
+  }
+
+  h4 {
+    font-size: 20px;
+  }
+}
+
+
+}
